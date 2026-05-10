@@ -1,14 +1,10 @@
 # PAB-Road 🛣️
 
-本仓库是论文 `2.PAB-Road.pdf` 的代码整理版本，本机论文路径为：
+## PAB-Road: A Patch-wise Boundary for Road Network Extraction via Multitask UNet
 
-```text
-/home/wenhai-li/HihiNote/Note/Project/PAB-Road/2.PAB-Road.pdf
-```
+当前代码主要包含训练、尺寸推理、细化、拓扑后处理和评估流程。数据集、训练权重、日志和推理结果体积较大，默认不提交到 GitHub。
 
-当前代码主要包含训练、2048 尺寸推理、细化、拓扑后处理和评估流程。数据集、训练权重、日志和推理结果体积较大，默认不提交到 GitHub。
-
-## 环境准备 🧰
+## 🧰 环境准备
 
 本机已有 conda 环境：
 
@@ -25,7 +21,7 @@ pip install numpy tqdm scikit-learn scipy opencv-python scikit-image h5py pyyaml
 
 `torch` 和 `torchvision` 建议根据 CUDA 版本从 PyTorch 官方源安装。
 
-## 数据目录 📁
+## 📁 数据目录
 
 配置文件为：
 
@@ -63,7 +59,7 @@ line_train_edges_4_2048/
 
 注意：当前 `dataloader_2048.py` 会读取 `line_train_edges_4_2048`，虽然推理本身没有使用 GT 边标签作为模型输入。
 
-## 生成边标签 🔗
+## 🔗 生成边标签
 
 边标签生成脚本位于：
 
@@ -82,7 +78,7 @@ python edge_new.py
 
 `valid` 和 `test` 同理。
 
-## 训练 🚂
+## 🚂 训练 
 
 在项目根目录执行：
 
@@ -101,7 +97,7 @@ logs/project_name/
 
 这些目录已被 `.gitignore` 排除，不会上传到 GitHub。
 
-## 2048 推理 🔍
+## 🔍 推理 
 
 确认 `inference_all_2048.py` 中的权重路径存在：
 
@@ -125,7 +121,7 @@ results/points_2048/
 results/edges_2048/
 ```
 
-## 后处理与评估 📊
+## 📊 后处理与评估
 
 线结果细化：
 
