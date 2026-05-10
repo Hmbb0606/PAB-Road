@@ -1,0 +1,47 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# IDE / local agent files
+.idea/
+.vscode/
+.agents/
+.codex/
+
+# Training and inference artifacts
+checkpoints/
+logs/
+results/
+metrics/*.png
+*.pth
+*.pt
+*.ckpt
+log.txt
+
+# Dataset files. Keep dataset scripts tracked through explicit exceptions below.
+datasets/city-scale/**
+!datasets/city-scale/
+!datasets/city-scale/train/
+!datasets/city-scale/valid/
+!datasets/city-scale/test/
+!datasets/city-scale/train/edge_new.py
+!datasets/city-scale/valid/edge_new.py
+!datasets/city-scale/test/edge_new.py
+
+# Large local data / generated assets
+*.mat
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# OS files
+.DS_Store
+Thumbs.db

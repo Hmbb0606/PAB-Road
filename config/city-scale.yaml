@@ -1,0 +1,13 @@
+train: "/home/wenhai-li/Code/PAB-Road/datasets/city-scale/train"
+valid: "/home/wenhai-li/Code/PAB-Road/datasets/city-scale/valid"
+test: "/home/wenhai-li/Code/PAB-Road/datasets/city-scale/test"
+log: "logs"
+logging_step: 1
+validation_interval: 1000 # Save and valid have same interval
+checkpoints: "checkpoints"
+
+batch_size: 1
+lr: 0.001
+RESNET_PLUS_PLUS: False
+IMAGE_SIZE: 4096
+CROP_SIZE: 512
